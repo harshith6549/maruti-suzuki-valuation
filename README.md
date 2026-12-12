@@ -2,7 +2,7 @@
 
 A three-statement financial model and valuation of Maruti Suzuki India Ltd (NSE: MARUTI), built from five years of annual reports with forecasts to FY31.
 
-**View the model online (view-only):** [Google Sheets link](PASTE-YOUR-LINK-HERE)  
+**View the model online (view-only):** [Google Sheets link]((https://docs.google.com/spreadsheets/d/1LrOfPt-IG6RFbv-LWVoqNUIhuIb1VJe027v2CeWAK5I/edit?usp=sharing))  
 **Summary report:** [`Maruti_Suzuki_Valuation_Summary.pdf`](Maruti_Suzuki_Valuation_Summary.pdf)  
 **Full working Excel model:** available on request
 
